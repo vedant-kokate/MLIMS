@@ -11,11 +11,7 @@ Every physical item is a `Product` with a unique barcode (`unique_identifier`). 
 
 ## Team
 
-| | |
-| --- | --- |
-| [@mishrakeshav](https://github.com/mishrakeshav), [@mohilkhare1708](https://github.com/mohilkhare1708) | Django server and web dashboard |
-| [@Phoenix009](https://github.com/Phoenix009) | Flutter app |
-| [@vedant-kokate](https://github.com/vedant-kokate) | Flutter product details screen: the card that shows a scanned product's details from `products/fetch/` |
+A hackathon team project, built together with [@mohilkhare1708](https://github.com/mohilkhare1708), [@mishrakeshav](https://github.com/mishrakeshav) and [@Phoenix009](https://github.com/Phoenix009).
 
 This is my fork. The original repo is [mohilkhare1708/MLIMS](https://github.com/mohilkhare1708/MLIMS).
 
